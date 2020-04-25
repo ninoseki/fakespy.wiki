@@ -1,3 +1,5 @@
+Note: this memo is based on codes from `81be513b158d6eb6ef0bd67432e0b28de65b195e84e06facc4fa20b8c48a4b54`.
+
 # Commands
 
 ## GetMessage2
